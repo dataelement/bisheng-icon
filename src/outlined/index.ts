@@ -104,6 +104,7 @@ export { default as RightTriangle } from './RightTriangle';
 export { default as Round } from './Round';
 export { default as Rss } from './Rss';
 export { default as SafeRetrieval } from './SafeRetrieval';
+export { default as Save } from './Save';
 export { default as Seal } from './Seal';
 export { default as Search } from './Search';
 export { default as Send } from './Send';
