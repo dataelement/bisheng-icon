@@ -1,3 +1,4 @@
+export { default as AssistantApp } from './AssistantApp';
 export { default as FileAudio } from './FileAudio';
 export { default as FileCsv } from './FileCsv';
 export { default as FileDoc } from './FileDoc';
@@ -8,3 +9,5 @@ export { default as FileTxt } from './FileTxt';
 export { default as FileVideo } from './FileVideo';
 export { default as FileXls } from './FileXls';
 export { default as Folder } from './Folder';
+export { default as VibeApp } from './VibeApp';
+export { default as WorkflowApp } from './WorkflowApp';
