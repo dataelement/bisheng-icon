@@ -1,4 +1,5 @@
 export { default as Application } from './Application';
+export { default as AssistantApp } from './AssistantApp';
 export { default as Attention } from './Attention';
 export { default as Book } from './Book';
 export { default as CheckCircle } from './CheckCircle';
@@ -11,3 +12,5 @@ export { default as PlayerPause } from './PlayerPause';
 export { default as PlayerPlay } from './PlayerPlay';
 export { default as Rss } from './Rss';
 export { default as Tag } from './Tag';
+export { default as VibeApp } from './VibeApp';
+export { default as WorkflowApp } from './WorkflowApp';
