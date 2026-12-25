@@ -1,4 +1,5 @@
 export { default as AssistantApp } from './AssistantApp';
+export { default as ExternalApp } from './ExternalApp';
 export { default as FileAudio } from './FileAudio';
 export { default as FileCsv } from './FileCsv';
 export { default as FileDoc } from './FileDoc';

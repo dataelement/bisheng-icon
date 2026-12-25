@@ -1,0 +1,51 @@
+import { forwardRef } from 'react';
+import type { IconProps } from '../types';
+
+const ExternalApp = forwardRef<SVGSVGElement, IconProps>(
+  ({ size = 24, ...props }, ref) => (
+    <svg
+      ref={ref}
+      xmlns="http://www.w3.org/2000/svg"
+      width={size}
+      height={size}
+      viewBox="0 0 25 25"
+      {...props}
+    >
+      <path d="M1.74561 11.9563C1.74561 8.84039 1.74561 7.28243 2.35201 6.0923C2.88541 5.04544 3.73654 4.19431 4.7834 3.6609C5.97353 3.0545 7.5315 3.0545 10.6474 3.0545H12.9165C16.0324 3.0545 17.5904 3.0545 18.7805 3.6609C19.8274 4.19431 20.6785 5.04544 21.2119 6.0923C21.8183 7.28243 21.8183 8.84039 21.8183 11.9563V14.2254C21.8183 17.3413 21.8183 18.8993 21.2119 20.0894C20.6785 21.1363 19.8274 21.9874 18.7805 22.5208C17.5904 23.1272 16.0324 23.1272 12.9165 23.1272H10.6474C7.53149 23.1272 5.97353 23.1272 4.7834 22.5208C3.73654 21.9874 2.88541 21.1363 2.35201 20.0894C1.74561 18.8993 1.74561 17.3413 1.74561 14.2254V11.9563Z" fill="url(#paint0_linear_330780_371)"/>
+<g filter="url(#filter0_f_330780_371)">
+<path d="M2.83643 12C2.83643 10.1241 2.83643 9.18619 3.00637 8.40894C3.62094 5.5981 5.81636 3.40268 8.6272 2.78811C9.40445 2.61816 10.3424 2.61816 12.2182 2.61816H12.6546C14.5305 2.61816 15.4684 2.61816 16.2457 2.78811C19.0565 3.40268 21.2519 5.5981 21.8665 8.40894C22.0364 9.18619 22.0364 10.1241 22.0364 12V12C22.0364 13.8758 22.0364 14.8138 21.8665 15.591C21.2519 18.4019 19.0565 20.5973 16.2457 21.2119C15.4684 21.3818 14.5305 21.3818 12.6546 21.3818H12.2182C10.3424 21.3818 9.40445 21.3818 8.6272 21.2119C5.81636 20.5973 3.62094 18.4019 3.00637 15.591C2.83643 14.8138 2.83643 13.8758 2.83643 12V12Z" fill="url(#paint1_linear_330780_371)"/>
+</g>
+<g filter="url(#filter1_f_330780_371)">
+<ellipse cx="12.0271" cy="12.709" rx="7.77273" ry="7.36364" fill="#733DFF" fillOpacity="0.34"/>
+</g>
+<path d="M12.5315 11.6855C12.7126 11.5048 13.0058 11.5047 13.1868 11.6855C13.3679 11.8665 13.3679 12.1607 13.1868 12.3417L11.469 14.0595C11.288 14.2406 10.9939 14.2406 10.8128 14.0595C10.632 13.8785 10.6321 13.5852 10.8128 13.4042L12.5315 11.6855Z" fill="white"/>
+<path d="M13.0081 9.49017C13.9051 8.5932 15.3445 8.5932 16.2415 9.49017C17.1384 10.3871 17.1385 11.8266 16.2415 12.7236L15.4778 13.4872C15.2968 13.6682 15.0026 13.6683 14.8216 13.4872C14.6406 13.3062 14.6406 13.0121 14.8216 12.831L15.5853 12.0673C16.1201 11.5325 16.1201 10.6813 15.5853 10.1464C15.0504 9.61157 14.1992 9.61157 13.6644 10.1464L12.9007 10.9091C12.7196 11.0902 12.4255 11.0902 12.2444 10.9091C12.0638 10.7281 12.0636 10.4348 12.2444 10.2538L13.0081 9.49017Z" fill="white"/>
+<path d="M8.52234 12.2582C8.70328 12.0773 8.99655 12.0775 9.17761 12.2582C9.35867 12.4392 9.35867 12.7334 9.17761 12.9144L8.41492 13.6781C7.88007 14.2129 7.88007 15.0641 8.41492 15.599C8.94977 16.1338 9.80098 16.1338 10.3358 15.599L11.0995 14.8353C11.2805 14.6544 11.5747 14.6543 11.7557 14.8353C11.9368 15.0163 11.9367 15.3105 11.7557 15.4916L10.9921 16.2552C10.0951 17.1522 8.65564 17.1522 7.75867 16.2552C6.86169 15.3583 6.86169 13.9188 7.75867 13.0218L8.52234 12.2582Z" fill="white"/>
+<defs>
+<filter id="filter0_f_330780_371" x="0.218244" y="-1.78814e-05" width="24.4366" height="24" filterUnits="userSpaceOnUse" colorInterpolationFilters="sRGB">
+<feFlood floodOpacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.30909" result="effect1_foregroundBlur_330780_371"/>
+</filter>
+<filter id="filter1_f_330780_371" x="1.41803" y="2.50903" width="21.2181" height="20.4" filterUnits="userSpaceOnUse" colorInterpolationFilters="sRGB">
+<feFlood floodOpacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.41818" result="effect1_foregroundBlur_330780_371"/>
+</filter>
+<linearGradient id="paint0_linear_330780_371" x1="4.81227" y1="20.0606" x2="18.7517" y2="6.12117" gradientUnits="userSpaceOnUse">
+<stop stopColor="#733DFF"/>
+<stop offset="0.42" stopColor="#8E5FFF" stopOpacity="0.82"/>
+<stop offset="0.92" stopColor="#C9B3FF" stopOpacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_330780_371" x1="5.76976" y1="18.5151" x2="18.7966" y2="5.18532" gradientUnits="userSpaceOnUse">
+<stop stopColor="#7D4AFF" stopOpacity="0.86"/>
+<stop offset="0.55" stopColor="#A682FF" stopOpacity="0.58"/>
+<stop offset="1" stopColor="#DDD0FF" stopOpacity="0.16"/>
+</linearGradient>
+</defs>
+    </svg>
+  )
+);
+
+ExternalApp.displayName = 'ExternalApp';
+export default ExternalApp;
